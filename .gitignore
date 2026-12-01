@@ -37,3 +37,4 @@ google-services.json
 
 # 本地 API Token 不入库
 app/src/main/assets/api_token.txt
+.mimosa/
